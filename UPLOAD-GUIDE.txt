@@ -1,0 +1,31 @@
+MarketView 4.18 - how to put it on your GitHub repo
+=====================================================
+
+1. Unzip this file on your computer. You get a folder: market-view-4.18.
+
+2. On github.com, sign in and open your market-view repo
+   (github.com/brassberrynine/market-view).
+
+3. Click "Add file" (near the top right) and choose "Upload files".
+
+4. Open the unzipped market-view-4.18 folder on your computer, select
+   everything inside it, and drag it all into the GitHub page.
+   Wait until every file finishes uploading.
+
+5. At the bottom, choose "Create a new branch for this commit and start
+   a pull request" and click "Commit changes".
+
+6. On the pull request page, check the changes, then click
+   "Merge pull request" and "Confirm merge".
+
+7. (Only if you have not done it for 4.16.) img/factor68.png and img/factor68.webp
+   are no longer in the zip, but GitHub uploads do not delete files: open the
+   "img" folder in the repo, open each file, ... menu, "Delete file", commit.
+
+8. Wait a minute, then open https://brassberrynine.github.io/market-view/
+   hard-refresh (Ctrl+Shift+R). The version at the bottom of Menu > About
+   should say 4.18.
+
+Nothing here changes your saved data, sign-in, or sync. Version 4.18 shows the
+Soft Glass 3D themes under Settings > Theme > New themes, with better text
+contrast, and keeps everything from 4.14 to 4.17.
